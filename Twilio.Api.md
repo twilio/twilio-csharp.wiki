@@ -619,14 +619,14 @@ Makes a GET request to an SMSMessage Instance resource.</p>
 GetSmsMessages ()
 </h3>
 <p>Returns a list of SMS messages.<br />
-The list includes paging information and is sorted by DateSent, with most recent messages first.<br />
+The list includes paging information.<br />
 Makes a GET request to the SMSMessage List resource.</p>
 <hr />
 <h3>
 <em style="font-weight:normal;">SmsMessageResult</em> 
 GetSmsMessages (to, from, dateSent, pageNumber, count)
 </h3>
-<p>Returns a filtered list of SMS messages. The list includes paging information and is sorted by DateSent, with most recent messages first.<br />
+<p>Returns a filtered list of SMS messages. The list includes paging information.<br />
 Makes a GET request to the SMSMessages List resource.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
@@ -949,8 +949,7 @@ Makes a GET request to the Calls List resource.</p>
 <em style="font-weight:normal;">void</em> 
 ListCalls (callback)
 </h3>
-<p>Returns a paged list of phone calls made to and from the account.<br />
-Sorted by DateUpdated with most-recent calls first.</p>
+<p>Returns a paged list of phone calls made to and from the account.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -962,7 +961,6 @@ Sorted by DateUpdated with most-recent calls first.</p>
 ListCalls (options)
 </h3>
 <p>Returns a paged list of phone calls made to and from the account.<br />
-Sorted by DateUpdated with most-recent calls first.<br />
 Makes a GET request to the Calls List resource.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
@@ -974,8 +972,7 @@ Makes a GET request to the Calls List resource.</p>
 <em style="font-weight:normal;">void</em> 
 ListCalls (options, callback)
 </h3>
-<p>Returns a paged list of phone calls made to and from the account.<br />
-Sorted by DateUpdated with most-recent calls first.</p>
+<p>Returns a paged list of phone calls made to and from the account.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -1042,7 +1039,7 @@ ListConferenceParticipants (conferenceSid, muted)
 ListConferences (options)
 </h3>
 <p>Returns a list of conferences within an account.<br />
-The list includes paging information and is sorted by DateUpdated, with most recent conferences first.<br />
+The list includes paging information.<br />
 Makes a POST request to the Conferences List resource.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
@@ -1055,14 +1052,14 @@ Makes a POST request to the Conferences List resource.</p>
 ListConferences ()
 </h3>
 <p>Returns a list of conferences within an account.<br />
-The list includes paging information and is sorted by DateUpdated, with most recent conferences first.<br />
+The list includes paging information.<br />
 Makes a GET request to the Conferences List resource.</p>
 <hr />
 <h3>
 <em style="font-weight:normal;">void</em> 
 ListConferences (options, callback)
 </h3>
-<p>Returns a list of conferences within an account. The list includes paging information and is sorted by DateUpdated, with most recent conferences first.</p>
+<p>Returns a list of conferences within an account. The list includes paging information.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -1074,7 +1071,7 @@ ListConferences (options, callback)
 <em style="font-weight:normal;">void</em> 
 ListConferences (callback)
 </h3>
-<p>Returns a list of conferences within an account. The list includes paging information and is sorted by DateUpdated, with most recent conferences first.</p>
+<p>Returns a list of conferences within an account. The list includes paging information.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -1132,7 +1129,7 @@ ListIncomingPhoneNumbers ()
 ListNotifications (log, messageDate, pageNumber, count)
 </h3>
 <p>Returns a filtered list of notifications generated for an account.<br />
-The list includes paging information and is sorted by DateUpdated, with most recent notifications first.<br />
+The list includes paging information.<br />
 Makes a GET request to a Notifications List resource.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
@@ -1148,14 +1145,14 @@ Makes a GET request to a Notifications List resource.</p>
 ListNotifications ()
 </h3>
 <p>Returns a list of notifications generated for an account.<br />
-The list includes paging information and is sorted by DateUpdated, with most recent notifications first.<br />
+The list includes paging information.<br />
 Makes a GET request to a Notifications List resource.</p>
 <hr />
 <h3>
 <em style="font-weight:normal;">void</em> 
 ListNotifications (callback)
 </h3>
-<p>Returns a list of notifications generated for an account. The list includes paging information and is sorted by DateUpdated, with most recent notifications first.</p>
+<p>Returns a list of notifications generated for an account. The list includes paging information.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -1166,7 +1163,7 @@ ListNotifications (callback)
 <em style="font-weight:normal;">void</em> 
 ListNotifications (log, messageDate, pageNumber, count, callback)
 </h3>
-<p>Returns a filtered list of notifications generated for an account. The list includes paging information and is sorted by DateUpdated, with most recent notifications first.</p>
+<p>Returns a filtered list of notifications generated for an account. The list includes paging information.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -1304,7 +1301,7 @@ ListShortCodes (shortCode, friendlyName)
 <em style="font-weight:normal;">void</em> 
 ListSmsMessages (callback)
 </h3>
-<p>Returns a list of SMS messages. The list includes paging information and is sorted by DateSent, with most recent messages first.</p>
+<p>Returns a list of SMS messages. The list includes paging information.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -1315,7 +1312,7 @@ ListSmsMessages (callback)
 <em style="font-weight:normal;">void</em> 
 ListSmsMessages (to, from, dateSent, pageNumber, count, callback)
 </h3>
-<p>Returns a filtered list of SMS messages. The list includes paging information and is sorted by DateSent, with most recent messages first.</p>
+<p>Returns a filtered list of SMS messages. The list includes paging information.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -1348,7 +1345,7 @@ ListSubAccounts ()
 <em style="font-weight:normal;">void</em> 
 ListTranscriptions (recordingSid, pageNumber, count, callback)
 </h3>
-<p>Returns a set of Transcriptions for a specific recording that includes paging information, sorted by 'DateUpdated', with most recent transcripts first.</p>
+<p>Returns a set of Transcriptions for a specific recording that includes paging information.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -1362,7 +1359,7 @@ ListTranscriptions (recordingSid, pageNumber, count, callback)
 <em style="font-weight:normal;">TranscriptionResult</em> 
 ListTranscriptions (pageNumber, count)
 </h3>
-<p>Returns a paged set of Transcriptions that includes paging information, sorted by 'DateUpdated', with most recent transcripts first.<br />
+<p>Returns a paged set of Transcriptions that includes paging information.<br />
 Makes a GET request to the Transcriptions List resource.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
@@ -1375,15 +1372,15 @@ Makes a GET request to the Transcriptions List resource.</p>
 <em style="font-weight:normal;">TranscriptionResult</em> 
 ListTranscriptions ()
 </h3>
-<p>Returns a set of Transcriptions that includes paging information, sorted by 'DateUpdated', with most recent transcripts first.<br />
+<p>Returns a set of Transcriptions that includes paging information.<br />
 Makes a GET request to the Transcriptions List resource.</p>
 <hr />
 <h3>
 <em style="font-weight:normal;">TranscriptionResult</em> 
 ListTranscriptions (recordingSid, pageNumber, count)
 </h3>
-<p>Returns a set of Transcriptions for a specific recording that includes paging information, sorted by 'DateUpdated',<br />
-with most recent transcripts first. Makes a GET request to a Recording Transcriptions List resource.</p>
+<p>Returns a set of Transcriptions for a specific recording that includes paging information.<br />
+Makes a GET request to a Recording Transcriptions List resource.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -1396,7 +1393,7 @@ with most recent transcripts first. Makes a GET request to a Recording Transcrip
 <em style="font-weight:normal;">void</em> 
 ListTranscriptions (pageNumber, count, callback)
 </h3>
-<p>Returns a paged set of Transcriptions that includes paging information, sorted by 'DateUpdated', with most recent transcripts first.</p>
+<p>Returns a paged set of Transcriptions that includes paging information.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
@@ -1409,7 +1406,7 @@ ListTranscriptions (pageNumber, count, callback)
 <em style="font-weight:normal;">void</em> 
 ListTranscriptions (callback)
 </h3>
-<p>Returns a set of Transcriptions that includes paging information, sorted by 'DateUpdated', with most recent transcripts first.</p>
+<p>Returns a set of Transcriptions that includes paging information.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
