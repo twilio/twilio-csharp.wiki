@@ -1,4 +1,3 @@
-
 <h1>Twilio REST API Wrapper</h1>
 <h2>Basic Usage</h2>
     
@@ -944,7 +943,6 @@ ListAvailableTollFreePhoneNumbers (isoCountryCode, contains, callback)
 ListCalls ()
 </h3>
 <p>Returns a paged list of phone calls made to and from the account.<br />
-Sorted by DateUpdated with most-recent calls first.<br />
 Makes a GET request to the Calls List resource.</p>
 <hr />
 <h3>
