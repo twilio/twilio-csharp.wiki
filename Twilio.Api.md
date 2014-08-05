@@ -3,7 +3,7 @@
     
     var twilio = new TwilioRestClient("AccountSidHere", "AuthTokenHere");
     var call = twilio.InitiateOutboundCall("+15558675309", "+15551112222", "TwiML_URL_Here");
-    var sms = twilio.SendSmsMessage("+15558675309", "+15551112222", "Hello world!");
+    var sms = twilio.SendMessage("+15558675309", "+15551112222", "Hello world!");
 
 <h2>Documentation Structure</h2>
 <h3>
@@ -1467,36 +1467,36 @@ RedirectCall (callSid, redirectUrl, redirectMethod, callback)
 <hr />
 <h3>
 <em style="font-weight:normal;">void</em> 
-SendSmsMessage (from, to, body, statusCallback, callback)
+SendMessage (from, to, body, statusCallback, callback)
 </h3>
-<p>Send a new SMS message to the specified recipients</p>
+<p>Send a new SMS or MMS message to the specified recipients</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
 <tr><th>from</th><td>string</td><td>The phone number to send the message from. Must be a Twilio-provided or ported local (not toll-free) number. Validated outgoing caller IDs cannot be used.</td></tr>
 <tr><th>to</th><td>string</td><td>The phone number to send the message to. If using the Sandbox, this number must be a validated outgoing caller ID</td></tr>
-<tr><th>body</th><td>string</td><td>The message to send. Must be 160 characters or less.</td></tr>
+<tr><th>body</th><td>string</td><td>The message to send, up to 1600 characters</td></tr>
 <tr><th>statusCallback</th><td>string</td><td>A URL that Twilio will POST to when your message is processed. Twilio will POST the SmsSid as well as SmsStatus=sent or SmsStatus=failed</td></tr>
 <tr><th>callback</th><td>Action&lt;SmsMessage&gt;</td><td>Method to call upon successful completion</td></tr>
 </table>
 <hr />
 <h3>
 <em style="font-weight:normal;">SmsMessage</em> 
-SendSmsMessage (from, to, body)
+SendMessage (from, to, body)
 </h3>
-<p>Send a new SMS message to the specified recipients.<br />
-Makes a POST request to the SMSMessages List resource.</p>
+<p>Send a new SMS or MMS message to the specified recipients.<br />
+Makes a POST request to the Messages List resource.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
 <tr><th>from</th><td>string</td><td>The phone number to send the message from. Must be a Twilio-provided or ported local (not toll-free) number. Validated outgoing caller IDs cannot be used.</td></tr>
 <tr><th>to</th><td>string</td><td>The phone number to send the message to. If using the Sandbox, this number must be a validated outgoing caller ID</td></tr>
-<tr><th>body</th><td>string</td><td>The message to send. Must be 160 characters or less.</td></tr>
+<tr><th>body</th><td>string</td><td>The message to send. Must be 1600 bytes or less.</td></tr>
 </table>
 <hr />
 <h3>
 <em style="font-weight:normal;">void</em> 
-SendSmsMessage (from, to, body, callback)
+SendMessage (from, to, body, callback)
 </h3>
 <p>Send a new SMS message to the specified recipients</p>
 <table>
@@ -1504,22 +1504,22 @@ SendSmsMessage (from, to, body, callback)
 						
 <tr><th>from</th><td>string</td><td>The phone number to send the message from. Must be a Twilio-provided or ported local (not toll-free) number. Validated outgoing caller IDs cannot be used.</td></tr>
 <tr><th>to</th><td>string</td><td>The phone number to send the message to. If using the Sandbox, this number must be a validated outgoing caller ID</td></tr>
-<tr><th>body</th><td>string</td><td>The message to send. Must be 160 characters or less.</td></tr>
+<tr><th>body</th><td>string</td><td>The message to send. Must be 1600 bytes or less.</td></tr>
 <tr><th>callback</th><td>Action&lt;SmsMessage&gt;</td><td>Method to call upon successful completion</td></tr>
 </table>
 <hr />
 <h3>
-<em style="font-weight:normal;">SmsMessage</em> 
-SendSmsMessage (from, to, body, statusCallback)
+<em style="font-weight:normal;">Message</em> 
+SendMessage (from, to, body, statusCallback)
 </h3>
-<p>Send a new SMS message to the specified recipients<br />
-Makes a POST request to the SMSMessages List resource.</p>
+<p>Send a new SMS or MMS message to the specified recipients<br />
+Makes a POST request to the Messages List resource.</p>
 <table>
 <tr><th>Name</th><th>Type</th><th>Summary</th></tr>
 						
 <tr><th>from</th><td>string</td><td>The phone number to send the message from. Must be a Twilio-provided or ported local (not toll-free) number. Validated outgoing caller IDs cannot be used.</td></tr>
 <tr><th>to</th><td>string</td><td>The phone number to send the message to. If using the Sandbox, this number must be a validated outgoing caller ID</td></tr>
-<tr><th>body</th><td>string</td><td>The message to send. Must be 160 characters or less.</td></tr>
+<tr><th>body</th><td>string</td><td>The message to send. Must be 1600 bytes or less.</td></tr>
 <tr><th>statusCallback</th><td>string</td><td>A URL that Twilio will POST to when your message is processed. Twilio will POST the SmsSid as well as SmsStatus=sent or SmsStatus=failed</td></tr>
 </table>
 <hr />
