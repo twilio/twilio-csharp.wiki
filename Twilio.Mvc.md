@@ -44,6 +44,8 @@ You can inherit from TwilioController to get some additional helper methods.
 
 ## Deploying to Azure Cloud Service Worker Roles
 
+(thanks to @MSDP and @mikewo for helping to identify and create work-around for this)
+
 Deploying an application using this library to an Azure Cloud Service Worker Role requires that you create and deploy an additional configuration file containing binding redirect information for `System.Web.Mvc.dll`.
 
 1. Add a new file named `[YourProjectName].dll.config` to your project
